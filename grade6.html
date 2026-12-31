@@ -797,8 +797,36 @@
         // C2-EPE's own Mathematics videos — Unit N = video Unit N.
         // Mathematics videos live in their own repository, c2epe-math.
         // A YouTube link can still be used instead: put it in videoId and remove mp4.
-        const VIDEO_BASE = 'https://chansokkh7-spec.github.io/c2epe-math/grade6/';
-        const VIDEO_LESSONS = {};
+        const VIDEO_BASE = 'https://chansokkh7-spec.github.io/c2epe-math2/';
+        const VIDEO_LESSONS = {
+            Grade6: {
+                1: { mp4: VIDEO_BASE + 'Math-Grade6-Unit01-Place-Value-and-Powers-of-Ten.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                2: { mp4: VIDEO_BASE + 'Math-Grade6-Unit02-Rounding-and-Significant-Figures.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                3: { mp4: VIDEO_BASE + 'Math-Grade6-Unit03-Negative-Numbers-and-Integers.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                4: { mp4: VIDEO_BASE + 'Math-Grade6-Unit04-Factors-Multiples-and-Prime-Factors.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                5: { mp4: VIDEO_BASE + 'Math-Grade6-Unit05-Mental-Methods-and-Estimation.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                6: { mp4: VIDEO_BASE + 'Math-Grade6-Unit06-Fractions-All-Four-Operations.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                7: { mp4: VIDEO_BASE + 'Math-Grade6-Unit07-Decimals-and-Percentages.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                8: { mp4: VIDEO_BASE + 'Math-Grade6-Unit08-Percentage-Change.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                9: { mp4: VIDEO_BASE + 'Math-Grade6-Unit09-Ratio-and-Sharing.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                10: { mp4: VIDEO_BASE + 'Math-Grade6-Unit10-Direct-and-Inverse-Proportion.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                11: { mp4: VIDEO_BASE + 'Math-Grade6-Unit11-Algebra-Using-Letters.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                12: { mp4: VIDEO_BASE + 'Math-Grade6-Unit12-Simplifying-Expressions.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                13: { mp4: VIDEO_BASE + 'Math-Grade6-Unit13-Solving-Linear-Equations.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                14: { mp4: VIDEO_BASE + 'Math-Grade6-Unit14-Sequences-and-Rules.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                15: { mp4: VIDEO_BASE + 'Math-Grade6-Unit15-Coordinates-and-Graphs.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                16: { mp4: VIDEO_BASE + 'Math-Grade6-Unit16-Angles-and-Parallel-Lines.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                17: { mp4: VIDEO_BASE + 'Math-Grade6-Unit17-Polygons-and-Interior-Angles.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                18: { mp4: VIDEO_BASE + 'Math-Grade6-Unit18-Perimeter-Area-and-Circles.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                19: { mp4: VIDEO_BASE + 'Math-Grade6-Unit19-Volume-and-Surface-Area.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                20: { mp4: VIDEO_BASE + 'Math-Grade6-Unit20-Constructions-and-Loci.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                21: { mp4: VIDEO_BASE + 'Math-Grade6-Unit21-Pythagoras-Theorem.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                22: { mp4: VIDEO_BASE + 'Math-Grade6-Unit22-Data-Handling.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                23: { mp4: VIDEO_BASE + 'Math-Grade6-Unit23-Probability-and-Outcomes.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                24: { mp4: VIDEO_BASE + 'Math-Grade6-Unit24-Indices-and-Standard-Form.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                25: { mp4: VIDEO_BASE + 'Math-Grade6-Unit25-Problem-Solving-and-Review.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] }
+            }
+        };
 
         function youtubeIdOf(link) {
             const s = String(link || '').trim();
