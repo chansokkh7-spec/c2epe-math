@@ -797,8 +797,36 @@
         // C2-EPE's own Mathematics videos — Unit N = video Unit N.
         // Mathematics videos live in their own repository, c2epe-math.
         // A YouTube link can still be used instead: put it in videoId and remove mp4.
-        const VIDEO_BASE = 'https://chansokkh7-spec.github.io/c2epe-math/grade5/';
-        const VIDEO_LESSONS = {};
+        const VIDEO_BASE = 'https://chansokkh7-spec.github.io/c2epe-math/';
+        const VIDEO_LESSONS = {
+            Grade5: {
+                1: { mp4: VIDEO_BASE + 'Math-Grade5-Unit01-Numbers-to-1-000-000.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                2: { mp4: VIDEO_BASE + 'Math-Grade5-Unit02-Rounding-and-Estimating.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                3: { mp4: VIDEO_BASE + 'Math-Grade5-Unit03-Negative-Numbers-in-Context.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                4: { mp4: VIDEO_BASE + 'Math-Grade5-Unit04-Addition-and-Subtraction-of-Large-Numbers.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                5: { mp4: VIDEO_BASE + 'Math-Grade5-Unit05-Factors-Multiples-and-Primes.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                6: { mp4: VIDEO_BASE + 'Math-Grade5-Unit06-Square-and-Cube-Numbers.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                7: { mp4: VIDEO_BASE + 'Math-Grade5-Unit07-Multiplying-by-2-digit-Numbers.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                8: { mp4: VIDEO_BASE + 'Math-Grade5-Unit08-Short-and-Long-Division.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                9: { mp4: VIDEO_BASE + 'Math-Grade5-Unit09-Order-of-Operations.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                10: { mp4: VIDEO_BASE + 'Math-Grade5-Unit10-Adding-and-Subtracting-Fractions.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                11: { mp4: VIDEO_BASE + 'Math-Grade5-Unit11-Multiplying-Fractions.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                12: { mp4: VIDEO_BASE + 'Math-Grade5-Unit12-Fractions-Decimals-and-Percentages.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                13: { mp4: VIDEO_BASE + 'Math-Grade5-Unit13-Decimals-Add-and-Subtract.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                14: { mp4: VIDEO_BASE + 'Math-Grade5-Unit14-Decimals-Multiply-and-Divide.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                15: { mp4: VIDEO_BASE + 'Math-Grade5-Unit15-Ratio-and-Proportion.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                16: { mp4: VIDEO_BASE + 'Math-Grade5-Unit16-Angles-in-Shapes.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                17: { mp4: VIDEO_BASE + 'Math-Grade5-Unit17-Properties-of-2D-Shapes.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                18: { mp4: VIDEO_BASE + 'Math-Grade5-Unit18-3D-Shapes-and-Volume.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                19: { mp4: VIDEO_BASE + 'Math-Grade5-Unit19-Area-of-Rectangles-and-Triangles.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                20: { mp4: VIDEO_BASE + 'Math-Grade5-Unit20-Perimeter-of-Compound-Shapes.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                21: { mp4: VIDEO_BASE + 'Math-Grade5-Unit21-Translations-and-Reflections.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                22: { mp4: VIDEO_BASE + 'Math-Grade5-Unit22-Mean-Median-and-Mode.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                23: { mp4: VIDEO_BASE + 'Math-Grade5-Unit23-Line-Graphs-and-Pie-Charts.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                24: { mp4: VIDEO_BASE + 'Math-Grade5-Unit24-Probability-Scale.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                25: { mp4: VIDEO_BASE + 'Math-Grade5-Unit25-Problem-Solving-and-Review.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] }
+            }
+        };
 
         function youtubeIdOf(link) {
             const s = String(link || '').trim();
