@@ -797,8 +797,36 @@
         // C2-EPE's own Mathematics videos — Unit N = video Unit N.
         // Mathematics videos live in their own repository, c2epe-math.
         // A YouTube link can still be used instead: put it in videoId and remove mp4.
-        const VIDEO_BASE = 'https://chansokkh7-spec.github.io/c2epe-math/grade1/';
-        const VIDEO_LESSONS = {};
+        const VIDEO_BASE = 'https://chansokkh7-spec.github.io/c2epe-math/';
+        const VIDEO_LESSONS = {
+            Grade1: {
+                1: { mp4: VIDEO_BASE + 'Math-Grade1-Unit01-Counting-to-10.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                2: { mp4: VIDEO_BASE + 'Math-Grade1-Unit02-Numbers-11-to-20.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                3: { mp4: VIDEO_BASE + 'Math-Grade1-Unit03-Counting-to-50.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                4: { mp4: VIDEO_BASE + 'Math-Grade1-Unit04-Counting-to-100.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                5: { mp4: VIDEO_BASE + 'Math-Grade1-Unit05-More-Less-and-Equal.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                6: { mp4: VIDEO_BASE + 'Math-Grade1-Unit06-Ordering-Numbers.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                7: { mp4: VIDEO_BASE + 'Math-Grade1-Unit07-Tens-and-Ones.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                8: { mp4: VIDEO_BASE + 'Math-Grade1-Unit08-Adding-to-10.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                9: { mp4: VIDEO_BASE + 'Math-Grade1-Unit09-Adding-to-20.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                10: { mp4: VIDEO_BASE + 'Math-Grade1-Unit10-Taking-Away.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                11: { mp4: VIDEO_BASE + 'Math-Grade1-Unit11-Subtraction-to-20.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                12: { mp4: VIDEO_BASE + 'Math-Grade1-Unit12-Number-Bonds.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                13: { mp4: VIDEO_BASE + 'Math-Grade1-Unit13-Doubles-and-Halves.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                14: { mp4: VIDEO_BASE + 'Math-Grade1-Unit14-Odd-and-Even.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                15: { mp4: VIDEO_BASE + 'Math-Grade1-Unit15-2D-Shapes.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                16: { mp4: VIDEO_BASE + 'Math-Grade1-Unit16-3D-Shapes.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                17: { mp4: VIDEO_BASE + 'Math-Grade1-Unit17-Patterns.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                18: { mp4: VIDEO_BASE + 'Math-Grade1-Unit18-Position-and-Direction.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                19: { mp4: VIDEO_BASE + 'Math-Grade1-Unit19-Length-and-Height.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                20: { mp4: VIDEO_BASE + 'Math-Grade1-Unit20-Weight-and-Capacity.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                21: { mp4: VIDEO_BASE + 'Math-Grade1-Unit21-Time-Days-and-Months.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                22: { mp4: VIDEO_BASE + 'Math-Grade1-Unit22-Telling-the-Time.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                23: { mp4: VIDEO_BASE + 'Math-Grade1-Unit23-Money.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                24: { mp4: VIDEO_BASE + 'Math-Grade1-Unit24-Tally-Marks-and-Pictograms.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                25: { mp4: VIDEO_BASE + 'Math-Grade1-Unit25-Word-Problems.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+            }
+        };
 
         function youtubeIdOf(link) {
             const s = String(link || '').trim();
