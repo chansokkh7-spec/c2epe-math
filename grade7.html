@@ -797,8 +797,36 @@
         // C2-EPE's own Mathematics videos — Unit N = video Unit N.
         // Mathematics videos live in their own repository, c2epe-math.
         // A YouTube link can still be used instead: put it in videoId and remove mp4.
-        const VIDEO_BASE = 'https://chansokkh7-spec.github.io/c2epe-math/grade7/';
-        const VIDEO_LESSONS = {};
+        const VIDEO_BASE = 'https://chansokkh7-spec.github.io/c2epe-math2/';
+        const VIDEO_LESSONS = {
+            Grade7: {
+                1: { mp4: VIDEO_BASE + 'Math-Grade7-Unit01-Integers-and-Directed-Numbers.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                2: { mp4: VIDEO_BASE + 'Math-Grade7-Unit02-Powers-and-Roots.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                3: { mp4: VIDEO_BASE + 'Math-Grade7-Unit03-Prime-Factorisation.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                4: { mp4: VIDEO_BASE + 'Math-Grade7-Unit04-Fractions-and-Mixed-Numbers.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                5: { mp4: VIDEO_BASE + 'Math-Grade7-Unit05-Decimals-and-Rounding.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                6: { mp4: VIDEO_BASE + 'Math-Grade7-Unit06-Percentages.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                7: { mp4: VIDEO_BASE + 'Math-Grade7-Unit07-Ratio-and-Rate.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                8: { mp4: VIDEO_BASE + 'Math-Grade7-Unit08-Algebraic-Expressions.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                9: { mp4: VIDEO_BASE + 'Math-Grade7-Unit09-Expanding-and-Factorising.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                10: { mp4: VIDEO_BASE + 'Math-Grade7-Unit10-Solving-Linear-Equations.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                11: { mp4: VIDEO_BASE + 'Math-Grade7-Unit11-Inequalities.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                12: { mp4: VIDEO_BASE + 'Math-Grade7-Unit12-Sequences.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                13: { mp4: VIDEO_BASE + 'Math-Grade7-Unit13-Coordinates-and-Straight-Lines.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                14: { mp4: VIDEO_BASE + 'Math-Grade7-Unit14-Angles-and-Parallel-Lines.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                15: { mp4: VIDEO_BASE + 'Math-Grade7-Unit15-Triangles-and-Quadrilaterals.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                16: { mp4: VIDEO_BASE + 'Math-Grade7-Unit16-Area-and-Perimeter.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                17: { mp4: VIDEO_BASE + 'Math-Grade7-Unit17-Circles.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                18: { mp4: VIDEO_BASE + 'Math-Grade7-Unit18-3D-Shapes-Volume-and-Nets.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                19: { mp4: VIDEO_BASE + 'Math-Grade7-Unit19-Transformations.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                20: { mp4: VIDEO_BASE + 'Math-Grade7-Unit20-Constructions-and-Bearings.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                21: { mp4: VIDEO_BASE + 'Math-Grade7-Unit21-Collecting-and-Representing-Data.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                22: { mp4: VIDEO_BASE + 'Math-Grade7-Unit22-Averages-and-Range.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                23: { mp4: VIDEO_BASE + 'Math-Grade7-Unit23-Probability.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                24: { mp4: VIDEO_BASE + 'Math-Grade7-Unit24-Problem-Solving-with-Number.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                25: { mp4: VIDEO_BASE + 'Math-Grade7-Unit25-Review-and-Investigations.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] }
+            }
+        };
 
         function youtubeIdOf(link) {
             const s = String(link || '').trim();
