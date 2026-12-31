@@ -797,8 +797,36 @@
         // C2-EPE's own Mathematics videos — Unit N = video Unit N.
         // Mathematics videos live in their own repository, c2epe-math.
         // A YouTube link can still be used instead: put it in videoId and remove mp4.
-        const VIDEO_BASE = 'https://chansokkh7-spec.github.io/c2epe-math/grade3/';
-        const VIDEO_LESSONS = {};
+        const VIDEO_BASE = 'https://chansokkh7-spec.github.io/c2epe-math/';
+        const VIDEO_LESSONS = {
+            Grade3: {
+                1: { mp4: VIDEO_BASE + 'Math-Grade3-Unit01-Numbers-to-1000.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                2: { mp4: VIDEO_BASE + 'Math-Grade3-Unit02-Comparing-and-Ordering-to-1000.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                3: { mp4: VIDEO_BASE + 'Math-Grade3-Unit03-Rounding-to-10-and-100.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                4: { mp4: VIDEO_BASE + 'Math-Grade3-Unit04-Mental-Addition.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                5: { mp4: VIDEO_BASE + 'Math-Grade3-Unit05-Written-Addition.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                6: { mp4: VIDEO_BASE + 'Math-Grade3-Unit06-Mental-Subtraction.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                7: { mp4: VIDEO_BASE + 'Math-Grade3-Unit07-Written-Subtraction.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                8: { mp4: VIDEO_BASE + 'Math-Grade3-Unit08-The-3-and-4-Times-Tables.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                9: { mp4: VIDEO_BASE + 'Math-Grade3-Unit09-The-6-7-8-and-9-Times-Tables.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                10: { mp4: VIDEO_BASE + 'Math-Grade3-Unit10-Multiplying-by-10-and-100.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                11: { mp4: VIDEO_BASE + 'Math-Grade3-Unit11-Multiplying-Two-digit-Numbers.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                12: { mp4: VIDEO_BASE + 'Math-Grade3-Unit12-Division-Facts.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                13: { mp4: VIDEO_BASE + 'Math-Grade3-Unit13-Dividing-Two-digit-Numbers.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                14: { mp4: VIDEO_BASE + 'Math-Grade3-Unit14-Unit-Fractions.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                15: { mp4: VIDEO_BASE + 'Math-Grade3-Unit15-Non-unit-Fractions.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                16: { mp4: VIDEO_BASE + 'Math-Grade3-Unit16-Equivalent-Fractions.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                17: { mp4: VIDEO_BASE + 'Math-Grade3-Unit17-Comparing-Fractions.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                18: { mp4: VIDEO_BASE + 'Math-Grade3-Unit18-Angles-and-Right-Angles.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                19: { mp4: VIDEO_BASE + 'Math-Grade3-Unit19-2D-Shapes-and-Lines.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                20: { mp4: VIDEO_BASE + 'Math-Grade3-Unit20-3D-Shapes-and-Nets.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                21: { mp4: VIDEO_BASE + 'Math-Grade3-Unit21-Length-Mass-and-Capacity.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                22: { mp4: VIDEO_BASE + 'Math-Grade3-Unit22-Perimeter.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                23: { mp4: VIDEO_BASE + 'Math-Grade3-Unit23-Time-and-Duration.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                24: { mp4: VIDEO_BASE + 'Math-Grade3-Unit24-Pictograms-and-Bar-Charts.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] },
+                25: { mp4: VIDEO_BASE + 'Math-Grade3-Unit25-Problem-Solving-and-Review.mp4?v=20261231', dateAdded: '2026-12-31', checkpoints: [] }
+            }
+        };
 
         function youtubeIdOf(link) {
             const s = String(link || '').trim();
