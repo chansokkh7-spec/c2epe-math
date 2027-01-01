@@ -797,8 +797,36 @@
         // C2-EPE's own Mathematics videos — Unit N = video Unit N.
         // Mathematics videos live in their own repository, c2epe-math.
         // A YouTube link can still be used instead: put it in videoId and remove mp4.
-        const VIDEO_BASE = 'https://chansokkh7-spec.github.io/c2epe-math/grade10/';
-        const VIDEO_LESSONS = {};
+        const VIDEO_BASE = 'https://chansokkh7-spec.github.io/c2epe-math2/';
+        const VIDEO_LESSONS = {
+            Grade10: {
+                1: { mp4: VIDEO_BASE + 'Math-Grade10-Unit01-Number-and-Language-of-Maths.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                2: { mp4: VIDEO_BASE + 'Math-Grade10-Unit02-HCF-LCM-and-Prime-Factors.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                3: { mp4: VIDEO_BASE + 'Math-Grade10-Unit03-Fractions-Decimals-and-Percentages.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                4: { mp4: VIDEO_BASE + 'Math-Grade10-Unit04-Ratio-and-Proportion.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                5: { mp4: VIDEO_BASE + 'Math-Grade10-Unit05-Percentages-and-Financial-Maths.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                6: { mp4: VIDEO_BASE + 'Math-Grade10-Unit06-Indices-and-Standard-Form.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                7: { mp4: VIDEO_BASE + 'Math-Grade10-Unit07-Surds-and-Bounds.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                8: { mp4: VIDEO_BASE + 'Math-Grade10-Unit08-Algebra-Expressions-and-Formulae.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                9: { mp4: VIDEO_BASE + 'Math-Grade10-Unit09-Linear-Equations-and-Inequalities.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                10: { mp4: VIDEO_BASE + 'Math-Grade10-Unit10-Simultaneous-Equations.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                11: { mp4: VIDEO_BASE + 'Math-Grade10-Unit11-Quadratic-Equations.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                12: { mp4: VIDEO_BASE + 'Math-Grade10-Unit12-Sequences.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                13: { mp4: VIDEO_BASE + 'Math-Grade10-Unit13-Graphs-of-Functions.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                14: { mp4: VIDEO_BASE + 'Math-Grade10-Unit14-Function-Notation.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                15: { mp4: VIDEO_BASE + 'Math-Grade10-Unit15-Angles-and-Polygons.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                16: { mp4: VIDEO_BASE + 'Math-Grade10-Unit16-Circle-Theorems.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                17: { mp4: VIDEO_BASE + 'Math-Grade10-Unit17-Mensuration.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                18: { mp4: VIDEO_BASE + 'Math-Grade10-Unit18-Pythagoras-and-Trigonometry.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                19: { mp4: VIDEO_BASE + 'Math-Grade10-Unit19-Sine-and-Cosine-Rules.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                20: { mp4: VIDEO_BASE + 'Math-Grade10-Unit20-Transformations-and-Vectors.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                21: { mp4: VIDEO_BASE + 'Math-Grade10-Unit21-Coordinate-Geometry.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                22: { mp4: VIDEO_BASE + 'Math-Grade10-Unit22-Sets-and-Venn-Diagrams.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                23: { mp4: VIDEO_BASE + 'Math-Grade10-Unit23-Statistics.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                24: { mp4: VIDEO_BASE + 'Math-Grade10-Unit24-Probability.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                25: { mp4: VIDEO_BASE + 'Math-Grade10-Unit25-Exam-Technique-and-Review.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+            }
+        };
 
         function youtubeIdOf(link) {
             const s = String(link || '').trim();
