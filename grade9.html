@@ -797,8 +797,36 @@
         // C2-EPE's own Mathematics videos — Unit N = video Unit N.
         // Mathematics videos live in their own repository, c2epe-math.
         // A YouTube link can still be used instead: put it in videoId and remove mp4.
-        const VIDEO_BASE = 'https://chansokkh7-spec.github.io/c2epe-math/grade9/';
-        const VIDEO_LESSONS = {};
+        const VIDEO_BASE = 'https://chansokkh7-spec.github.io/c2epe-math2/';
+        const VIDEO_LESSONS = {
+            Grade9: {
+                1: { mp4: VIDEO_BASE + 'Math-Grade9-Unit01-Number-Review-and-Estimation.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                2: { mp4: VIDEO_BASE + 'Math-Grade9-Unit02-Surds-and-Indices.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                3: { mp4: VIDEO_BASE + 'Math-Grade9-Unit03-Standard-Form-Calculations.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                4: { mp4: VIDEO_BASE + 'Math-Grade9-Unit04-Direct-and-Inverse-Proportion.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                5: { mp4: VIDEO_BASE + 'Math-Grade9-Unit05-Compound-Interest-and-Growth.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                6: { mp4: VIDEO_BASE + 'Math-Grade9-Unit06-Algebraic-Fractions.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                7: { mp4: VIDEO_BASE + 'Math-Grade9-Unit07-Quadratic-Equations.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                8: { mp4: VIDEO_BASE + 'Math-Grade9-Unit08-Simultaneous-Equations.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                9: { mp4: VIDEO_BASE + 'Math-Grade9-Unit09-Inequalities-and-Regions.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                10: { mp4: VIDEO_BASE + 'Math-Grade9-Unit10-Functions.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                11: { mp4: VIDEO_BASE + 'Math-Grade9-Unit11-Graphs-of-Functions.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                12: { mp4: VIDEO_BASE + 'Math-Grade9-Unit12-Gradients-and-Rates-of-Change.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                13: { mp4: VIDEO_BASE + 'Math-Grade9-Unit13-Trigonometry-in-Right-Triangles.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                14: { mp4: VIDEO_BASE + 'Math-Grade9-Unit14-Sine-and-Cosine-Rules.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                15: { mp4: VIDEO_BASE + 'Math-Grade9-Unit15-Circle-Theorems.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                16: { mp4: VIDEO_BASE + 'Math-Grade9-Unit16-Similar-Shapes-Area-and-Volume.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                17: { mp4: VIDEO_BASE + 'Math-Grade9-Unit17-Vectors.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                18: { mp4: VIDEO_BASE + 'Math-Grade9-Unit18-Transformations-Combined.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                19: { mp4: VIDEO_BASE + 'Math-Grade9-Unit19-Sectors-Arcs-and-Compound-Solids.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                20: { mp4: VIDEO_BASE + 'Math-Grade9-Unit20-Sets-and-Venn-Diagrams.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                21: { mp4: VIDEO_BASE + 'Math-Grade9-Unit21-Cumulative-Frequency-and-Box-Plots.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                22: { mp4: VIDEO_BASE + 'Math-Grade9-Unit22-Probability-Conditional.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                23: { mp4: VIDEO_BASE + 'Math-Grade9-Unit23-Histograms-and-Frequency-Density.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                24: { mp4: VIDEO_BASE + 'Math-Grade9-Unit24-Mathematical-Modelling.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                25: { mp4: VIDEO_BASE + 'Math-Grade9-Unit25-Review-and-Exam-Skills.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+            }
+        };
 
         function youtubeIdOf(link) {
             const s = String(link || '').trim();
