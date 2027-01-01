@@ -797,8 +797,36 @@
         // C2-EPE's own Mathematics videos — Unit N = video Unit N.
         // Mathematics videos live in their own repository, c2epe-math.
         // A YouTube link can still be used instead: put it in videoId and remove mp4.
-        const VIDEO_BASE = 'https://chansokkh7-spec.github.io/c2epe-math/grade12/';
-        const VIDEO_LESSONS = {};
+        const VIDEO_BASE = 'https://chansokkh7-spec.github.io/c2epe-math2/';
+        const VIDEO_LESSONS = {
+            Grade12: {
+                1: { mp4: VIDEO_BASE + 'Math-Grade12-Unit01-Quadratics-Revisited.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                2: { mp4: VIDEO_BASE + 'Math-Grade12-Unit02-Functions.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                3: { mp4: VIDEO_BASE + 'Math-Grade12-Unit03-Coordinate-Geometry.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                4: { mp4: VIDEO_BASE + 'Math-Grade12-Unit04-Circular-Measure.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                5: { mp4: VIDEO_BASE + 'Math-Grade12-Unit05-Trigonometry.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                6: { mp4: VIDEO_BASE + 'Math-Grade12-Unit06-Series.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                7: { mp4: VIDEO_BASE + 'Math-Grade12-Unit07-Differentiation.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                8: { mp4: VIDEO_BASE + 'Math-Grade12-Unit08-Integration.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                9: { mp4: VIDEO_BASE + 'Math-Grade12-Unit09-Logarithms-and-Exponentials.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                10: { mp4: VIDEO_BASE + 'Math-Grade12-Unit10-Algebraic-Fractions-and-Division.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                11: { mp4: VIDEO_BASE + 'Math-Grade12-Unit11-Further-Differentiation.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                12: { mp4: VIDEO_BASE + 'Math-Grade12-Unit12-Further-Integration.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                13: { mp4: VIDEO_BASE + 'Math-Grade12-Unit13-Numerical-Methods.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                14: { mp4: VIDEO_BASE + 'Math-Grade12-Unit14-Vectors.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                15: { mp4: VIDEO_BASE + 'Math-Grade12-Unit15-Differential-Equations.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                16: { mp4: VIDEO_BASE + 'Math-Grade12-Unit16-Complex-Numbers.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                17: { mp4: VIDEO_BASE + 'Math-Grade12-Unit17-Probability.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                18: { mp4: VIDEO_BASE + 'Math-Grade12-Unit18-Permutations-and-Combinations.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                19: { mp4: VIDEO_BASE + 'Math-Grade12-Unit19-Discrete-Random-Variables.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                20: { mp4: VIDEO_BASE + 'Math-Grade12-Unit20-The-Binomial-Distribution.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                21: { mp4: VIDEO_BASE + 'Math-Grade12-Unit21-The-Normal-Distribution.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                22: { mp4: VIDEO_BASE + 'Math-Grade12-Unit22-Sampling-and-Estimation.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                23: { mp4: VIDEO_BASE + 'Math-Grade12-Unit23-Hypothesis-Testing.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                24: { mp4: VIDEO_BASE + 'Math-Grade12-Unit24-Problem-Solving-Proof-and-Modelling.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+                25: { mp4: VIDEO_BASE + 'Math-Grade12-Unit25-University-Pathways-and-Review.mp4?v=20270101', dateAdded: '2027-01-01', checkpoints: [] },
+            }
+        };
 
         function youtubeIdOf(link) {
             const s = String(link || '').trim();
